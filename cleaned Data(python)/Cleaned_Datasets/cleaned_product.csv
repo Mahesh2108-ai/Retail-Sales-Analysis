@@ -1,0 +1,25 @@
+﻿product_id,product_name,category,unit_price,unit_cost,profit_per_unit
+P001,Headphones,Electronics,22537,15975.29,6561.71
+P002,Keyboard,Electronics,10497,9235.34,1261.66
+P003,Mouse,Electronics,15374,10216.75,5157.25
+P004,Monitor,Electronics,16211,11507.66,4703.34
+P005,Smartphone,Electronics,18634,11870.21,6763.79
+P006,Speaker,Electronics,12540,8471.88,4068.12
+P007,Office Chair,Furniture,11737,6951.57,4785.43
+P008,Desk,Furniture,7132,4762.89,2369.11
+P009,Bookshelf,Furniture,3322,1955.4,1366.6
+P010,Lamp,Furniture,24702,14928.09,9773.91
+P011,T-Shirt,Clothing,22323,15562.95,6760.05
+P012,Jeans,Clothing,18946,15693.9,3252.1
+P013,Jacket,Clothing,1989,1293.62,695.38
+P014,Shoes,Clothing,13698,9913.83,3784.17
+P015,Backpack,Clothing,15344,12997.95,2346.05
+P016,Mixer,Home & Kitchen,21739,16645.94,5093.06
+P017,Cookware Set,Home & Kitchen,20036,15033.06,5002.94
+P018,Water Bottle,Home & Kitchen,12773,10824.15,1948.85
+P019,Bedsheet,Home & Kitchen,23326,14665.4,8660.6
+P020,Storage Box,Home & Kitchen,4049,2974.74,1074.26
+P021,Yoga Mat,Sports,12247,10716.77,1530.23
+P022,Dumbbells,Sports,1455,1073.73,381.27
+P023,Cricket Bat,Sports,339,226.61,112.39
+P024,Football,Sports,4318,2769.58,1548.42
